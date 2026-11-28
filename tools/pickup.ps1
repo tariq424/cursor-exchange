@@ -1,7 +1,7 @@
-# Pulls cursor-exchange once a minute (Task Scheduler) and starts cursor-agent
+﻿# Pulls cursor-exchange once a minute (Task Scheduler) and starts cursor-agent
 # for the lowest waiting brief. Exits 0 when there is nothing to do.
 # A brief is waiting when to_cursor\CB-<n>.md exists and from_cursor\REPORT-CB-<n>.md does not.
-# CB-000 is onboarding, never a task. Does not start a second agent if one brief run is already up.
+# CB-000 is onboarding and CB-003 is closed, never tasks. Does not start a second agent if one brief run is already up.
 param([switch]$DryRun)
 
 $ErrorActionPreference = 'Continue'
@@ -39,7 +39,7 @@ function Get-WaitingBrief {
         if ($f.Name -notmatch '^(CB-(\d+))') { continue }
         $id = $Matches[1]
         $n = [int]$Matches[2]
-        if ($n -eq 0) { continue }
+        if ($n -eq 0 -or $n -eq 3) { continue }
         $report = Join-Path $Repo ('from_cursor\REPORT-{0}.md' -f $id)
         if (-not (Test-Path -LiteralPath $report)) {
             $found += [pscustomobject]@{ Id = $id; N = $n; File = $f.Name }
