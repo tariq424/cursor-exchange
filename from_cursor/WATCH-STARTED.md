@@ -1,9 +1,7 @@
 # WATCH-STARTED
 
-2026-11-27 8:02 PM ET
+2026-11-27 8:04 PM ET
 
-The self-poll loop is not up.
+The loop is up.
 
-CB-007 asked for a poll of to_cursor\ about once a minute. CB-008, filed immediately after it, supersedes that mechanism: this agent must not sit in a polling loop. The PC cron watches the queue and wakes the agent when a brief is waiting.
-
-If this file changes to say the loop is up, a self-poll was started. While it says the loop is not up, Koda should treat the cron as the watcher.
+A shell on this PC pulls F:\code\cursor-exchange about every 60 seconds. It exits only when a CB file in to_cursor\ has no from_cursor\REPORT-<id>.md. CB-000 and closed CB-001 through CB-008 are not treated as waiting. Tariq's panel instruction overrides CB-008 on this watcher. The first pull at 8:04:07 PM ET was already up to date, and the loop went to sleep.
