@@ -1,0 +1,17 @@
+{
+    "schema":  "stock-result/1",
+    "request_id":  "smoke_20261210_carter",
+    "status":  "error",
+    "delivered_at":  "2026-12-10T10:35:23-05:00",
+    "target_path":  "G:\\claude_work\\stock_smoke\\smoke_20261210_carter.mp4",
+    "source":  "Wikimedia Commons / Central Intelligence Agency",
+    "page_url":  "https://commons.wikimedia.org/wiki/File:President_Carter_Speaking_at_CIA_Headquarters,_16_August_1978.webm",
+    "download_url":  "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c5/President_Carter_Speaking_at_CIA_Headquarters%2C_16_August_1978.webm/President_Carter_Speaking_at_CIA_Headquarters%2C_16_August_1978.webm.480p.vp9.webm",
+    "licence":  "Public domain (U.S. federal government work, CIA; via Wikimedia Commons)",
+    "width":  0,
+    "height":  0,
+    "duration_sec":  0,
+    "bytes":  0,
+    "sha256":  "",
+    "people_check":  "President Jimmy Carter himself, real archival footage; no stand-in"
+}
